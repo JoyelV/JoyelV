@@ -187,7 +187,7 @@ Jan 2024 – Dec 2024
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=JoyelV&show_icons=true&theme=radical&include_all_commits=true" alt="GitHub Stats" />
 
-  <img height="165" src="./profile/streak.svg" alt="GitHub Streak" />
+  <img height="165" src="/profile/streak.svg" alt="GitHub Streak" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoyelV&layout=compact&theme=radical&langs_count=8&hide=html,css" alt="Most Used Languages" />
 </div>
 
