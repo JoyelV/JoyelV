@@ -182,11 +182,14 @@ Jan 2024 – Dec 2024
 
 ---
 
-### 📈 GitHub Analytics  
+### 📈 GitHub Analytics
+
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JoyelV&show_icons=true&theme=radical&count_private=true&include_all_commits=true">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=JoyelV&theme=radical">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoyelV&layout=compact&theme=radical&langs_count=8&hide=html,css">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JoyelV&show_icons=true&theme=radical&include_all_commits=true" alt="GitHub Stats" />
+
+  <img height="165" src="https://streak-stats.demolab.com/?user=JoyelV&theme=radical" alt="GitHub Streak" />
+
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoyelV&layout=compact&theme=radical&langs_count=8&hide=html,css" alt="Most Used Languages" />
 </div>
 
 ---
