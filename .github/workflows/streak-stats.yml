@@ -18,11 +18,14 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
+
       - name: Generate streak stats
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:
           options: user=${{ github.repository_owner }}&theme=radical&disable_animations=true&timezone=Asia%2FKolkata
           path: profile/streak.svg
+          token: ${{ secrets.STREAK_STATS_TOKEN }}
+
 
       - name: Commit streak stats
         run: |
